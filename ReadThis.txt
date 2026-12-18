@@ -1,0 +1,4 @@
+1. Download the folder inside the Windows or Mac folder
+2. Put this folder somewhere out of the way
+3. Open the folder and right click HopToIt.exe
+4. Create a Shortcut and place this on your Desktop
